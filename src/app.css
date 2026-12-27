@@ -1,0 +1,22 @@
+@font-face{font-family:Jost;font-weight:300;font-display:swap;src:url(fonts/jost-latin-300-normal.woff2)}
+@font-face{font-family:Jost;font-weight:400;font-display:swap;src:url(fonts/jost-latin-400-normal.woff2)}
+@font-face{font-family:Jost;font-weight:500;font-display:swap;src:url(fonts/jost-latin-500-normal.woff2)}
+:root{color-scheme:light}
+html,body{margin:0;height:100%;background:#fff;overscroll-behavior:none;-webkit-text-size-adjust:100%}
+a{color:#0d1b3e}button{-webkit-tap-highlight-color:#0d1b3e14;touch-action:manipulation}
+button:disabled{cursor:default!important}
+:focus-visible{outline:2px solid #0d1b3e;outline-offset:2px}
+.app{height:100vh;height:100dvh;display:flex;flex-direction:column;background:#fff;color:#0d1b3e;font:400 16px/1.45 Jost,"Century Gothic",system-ui,sans-serif;position:relative;overflow:hidden;padding-top:env(safe-area-inset-top,0px);box-sizing:border-box}
+.btn,.go{font:inherit;font-weight:500;color:#0d1b3e;background:#fff;border:1px solid #0d1b3e;border-radius:0;min-height:44px;padding:0 16px;cursor:pointer;white-space:nowrap}
+.go{color:#fff;background:#0d1b3e;font-size:17px;min-height:50px}.go:disabled{background:#6d7588;border-color:#6d7588}
+.link{font:inherit;color:#0d1b3e;background:none;border:0;padding:0;min-height:44px;text-decoration:underline;text-underline-offset:4px;cursor:pointer;text-align:left}
+.grey{color:#5a6376}.red{color:#96361f}
+.fld{display:block;min-width:0;color:#5a6376}.fld input{font:inherit;color:#0d1b3e;display:block;width:100%;box-sizing:border-box;height:46px;margin-top:4px;border:1px solid #0d1b3e;border-radius:0;background:#fff;padding:0 12px;-webkit-appearance:none;appearance:none}
+.form{display:grid;gap:18px;margin-top:12px}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cap{margin:0 0 6px;color:#5a6376}.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:inherit;color:#0d1b3e;background:#fff;border:1px solid #0d1b3e;border-radius:0;min-height:44px;padding:0 12px;cursor:pointer}.chip[aria-pressed=true]{color:#fff;background:#0d1b3e}
+.row{display:flex;justify-content:space-between;align-items:center;gap:14px}.h2{margin:0;font-weight:400;font-size:22px}
+.line{display:flex;align-items:center;gap:12px;border-bottom:1px solid #d9dbe0;min-height:52px}.line>:first-child{flex:1 1 0;min-width:0}
+.x{flex:0 0 44px;height:44px;border:0;background:none;padding:0;cursor:pointer;font:300 26px/1 Jost,sans-serif;color:#5a6376}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:10px}.pics button{font:inherit;color:#0d1b3e;background:#fff;border:1px solid #d9dbe0;border-radius:0;padding:8px 8px 10px;cursor:pointer}.pics button[aria-pressed=true]{border-color:#0d1b3e;box-shadow:inset 0 0 0 1px #0d1b3e;font-weight:500}.pics img{display:block;width:100%;height:auto}
+.up{flex:0 0 auto;display:flex;justify-content:space-between;align-items:center;gap:14px;background:#eef0f4;padding:6px 20px}
